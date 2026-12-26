@@ -1,0 +1,20 @@
+{
+  "name": "codex-theme-pure",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "通过本机 CDP 调整 macOS Codex 会话排版",
+  "os": ["darwin"],
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node cli.mjs start",
+    "launch": "node cli.mjs launch",
+    "status": "node cli.mjs status",
+    "set": "node cli.mjs set",
+    "install:agent": "node cli.mjs install",
+    "uninstall:agent": "node cli.mjs uninstall"
+  },
+  "dependencies": {
+    "ws": "8.21.3"
+  }
+}
